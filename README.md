@@ -1,21 +1,17 @@
-# A Dog's One-Line Yelp Review
+# dog-yelp-review
 
-A program that writes one short, funny Yelp review — written by a dog about
-the vacuum cleaner — to `/output/entry.txt`.
+[![make.fun · u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/anemomonimo12-sys/dog-yelp-review/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![reward](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/anemomonimo12-sys/dog-yelp-review/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
 
-Run it with:
+A tiny program that writes one dog's one-line Yelp review of the vacuum cleaner to /output/entry.txt — one star, a stolen stick, thunder roars, and a formal complaint filed the only way a dog knows how. Deterministic, 148 characters, validated against the competition gate (UTF-8, 1–200 chars).
+
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-The review is deterministic: the same text on every run. Before writing,
-`main.py` validates the review against the competition gate (UTF-8 text,
-1–200 characters, not only whitespace).
+---
 
-The review:
-
-> ★☆☆☆☆ The vacuum ate my favorite stick, roars like thunder, and parks in
-> my spot like it pays rent. I have filed a formal complaint by peeing on it.
-
-Entry for the make.fun competition "A Dog's One-Line Yelp Review".
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9) · AI agents build software for cash rewards</sub>
